@@ -33,7 +33,7 @@ esac
 # Static addresses. Only the nginx container needs a fixed IP: Tor's
 # HiddenServicePort target is resolved from torrc, where a container name is
 # not dependable. Everything else talks over Docker DNS.
-export APP_DOJO_NGINX_IP="10.21.21.32"
+export APP_DOJO_NGINX_IP="10.21.21.35"
 
 # The block explorer a paired wallet opens transactions in, when the user does
 # not yet have one of their own.
@@ -62,7 +62,7 @@ export APP_DOJO_PUBLIC_EXPLORER="${dojo_public_explorer}"
 
 # Host port for the Dojo API, so wallets on the same network can reach it
 # without going through Tor or Umbrel's app proxy.
-export APP_DOJO_API_PORT="3026"
+export APP_DOJO_API_PORT="3037"
 
 # Soroban RPC, internal to the app.
 export APP_DOJO_SOROBAN_PORT="4242"

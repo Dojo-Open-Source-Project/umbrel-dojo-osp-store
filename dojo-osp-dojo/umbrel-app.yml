@@ -3,7 +3,7 @@ id: dojo-osp-dojo
 category: bitcoin
 name: Dojo
 icon: https://raw.githubusercontent.com/Dojo-Open-Source-Project/umbrel-dojo-osp-store/HEAD/dojo-osp-dojo/icon.svg
-version: "1.30.0"
+version: "1.30.0-patch.1"
 tagline: Your own private backend for Ashigaru, Sentinel and Samourai
 description: >-
   Dojo indexes your own wallets against your own Bitcoin node, so the addresses
@@ -38,6 +38,9 @@ description: >-
   Whirlpool is not included. Its coordinator was shut down in 2024 and the
   service no longer exists.
 releaseNotes: >-
+  This community version moves Dojo to new ports, because its old ones now clash with umbrelOS itself and with other apps, which stopped Dojo from starting. Its page is now on port 3036, and the Dojo API for wallets on your local network on port 3037. A wallet paired over your local network has to be paired again. Wallets paired over Tor keep working.
+
+
   Dojo 1.30.0 rebuilds Dojo's internals for speed and reliability. The backend
   is now TypeScript, Bitcoin parsing and address derivation use Rust Bitcoin,
   and database lookups for wallet history are faster.
@@ -67,7 +70,7 @@ dependencies:
 repo: https://github.com/Dojo-Open-Source-Project/samourai-dojo
 support: https://github.com/Dojo-Open-Source-Project/samourai-dojo/issues
 
-port: 3025
+port: 3036
 gallery:
   - https://raw.githubusercontent.com/Dojo-Open-Source-Project/umbrel-dojo-osp-store/HEAD/dojo-osp-dojo/1.jpg
   - https://raw.githubusercontent.com/Dojo-Open-Source-Project/umbrel-dojo-osp-store/HEAD/dojo-osp-dojo/2.jpg
